@@ -1,0 +1,12 @@
+{
+  "name": "gcal-mcp",
+  "version": "1.0.0",
+  "description": "Starter Node.js project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
